@@ -1,0 +1,58 @@
+I TUOI FIORI - APP PER FRANCI
+============================
+
+1) SCARICA, ESTRAI E APRI
+- Estrai tutta la cartella "fiori_per_franci" (non aprire il file dentro lo ZIP).
+- In Visual Studio Code: File > Apri cartella > fiori_per_franci.
+- Nella barra laterale apri index.html (testi), style.css (grafica), app.js (funzionamento).
+
+2) IMMAGINI (GIÀ INCLUSE NELLO ZIP)
+Le immagini sono nella sottocartella images, con questi nomi esatti:
+  annaffiatoio.png
+  mazzo.png
+  mazzo_app1.png
+  mazzo_app2.png
+  rosa.png
+  tulipano.png
+Se vuoi usare le tue copie originali, sostituisci i file mantenendo questi nomi.
+Non spostare l'HTML o i file CSS/JS fuori dalla cartella.
+
+3) PROVA SUL COMPUTER
+- Installa in VS Code l'estensione "Live Server" se non la possiedi.
+- Fai clic destro su index.html e seleziona "Open with Live Server".
+- In alternativa, apri index.html con doppio clic: il gioco di base funziona,
+  ma il service worker/PWA e l'uso offline installato non funzionano da file://.
+
+4) PROVA SENZA ASPETTARE 24-48 ORE
+- Se il link locale è http://127.0.0.1:5500/index.html
+  aggiungi ?test=1 alla fine: http://127.0.0.1:5500/index.html?test=1
+- In basso appariranno 4 tasti: simula 24 h, 48 h, fiori freschi, ricomincia.
+- Per il link definitivo da mandare a Franci NON includere ?test=1.
+
+5) COME FUNZIONA
+- Alla prima apertura viene mostrata la frase del regalo.
+- Franci trascina, uno alla volta, 5 rose e 6 tulipani nel vaso.
+- In alternativa può usare il tasto 'aggiungila con un tocco'.
+- Riceve il mazzo già fresco. Dopo 24 ore si appassisce leggermente e si
+  attiva il tasto per annaffiare. Dopo 48 ore senza acqua si appassisce ancora.
+- Annaffiando, torna fresco; il tasto si blocca per altre 24 ore.
+- Il progresso è salvato sul dispositivo e sopravvive alla chiusura dell'app.
+
+6) PUBBLICAZIONE PER IPHONE (IN UN SECONDO MOMENTO)
+- Non basta mandare lo ZIP all'iPhone: pubblica la cartella su un sito HTTPS,
+  per esempio GitHub Pages o Netlify, mantenendo la struttura dei file.
+- Apri il link pubblicato in Safari su iPhone > Condividi > Aggiungi alla
+  schermata Home > Apri come app web > Aggiungi.
+- L'app funziona offline dopo che il sito è stato caricato almeno una volta
+  con connessione e tutti i file sono stati salvati in cache.
+
+7) NOTIFICHE
+Questa prima versione NON invia vere notifiche quotidiane a telefono chiuso.
+Per quello serve aggiungere in seguito un servizio Web Push con server
+(e il consenso di Franci). Il conteggio del tempo funziona già senza notifiche.
+
+8) ATTENZIONE AL SALVATAGGIO
+I progressi sono conservati localmente nel browser/PWA: se Franci elimina i
+relativi dati o disinstalla l'app, possono andare persi. Non c'è cloud account.
+
+Buon regalo! <3
