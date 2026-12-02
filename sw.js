@@ -1,6 +1,6 @@
 // Permette di riaprire l'app anche offline dopo il primo caricamento online.
 // Aumenta v1 a v2, v3... se vuoi forzare l'aggiornamento dei file in cache.
-const CACHE_NAME = "fiori-franci-v1";
+const CACHE_NAME = "fiori-franci-v2";
 const OFFLINE_FILES = [
   "./", "./index.html", "./style.css", "./app.js", "./manifest.webmanifest",
   "./icons/icon-192.png", "./icons/icon-512.png", "./icons/apple-touch-icon.png",
