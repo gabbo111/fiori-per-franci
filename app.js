@@ -181,9 +181,7 @@ window.addEventListener("blur", () => endDrag(false));
 byId("finishBtn").addEventListener("click", () => {
   if (state.placed < flowerSequence.length) return;
   state.phase = "home";
-  // I fiori arrivano già annaffiati. La prima annaffiatura sarà
-  // disponibile trascorse 24 ore da quando Franci riceve il mazzo.
-  if (!state.lastWateredAt) state.lastWateredAt = Date.now();
+  
   saveState();
   showScreen("home");
   renderHome();
@@ -195,6 +193,10 @@ function elapsedSinceWatering() {
   return Math.max(0, Date.now() - state.lastWateredAt);
 }
 function flowerCondition(elapsed) {
+  // Prima annaffiatura: fiori freschi e pulsante disponibile
+  if (elapsed === Infinity) return "fresh";
+
+  // Dopo l'annaffiatura
   if (elapsed < DAY_MS) return "fresh";
   if (elapsed < 2 * DAY_MS) return "slight";
   return "wilted";
